@@ -11,6 +11,11 @@
       "at": "2026-12-02T16:00:12.124799-06:00",
       "verdict": "failing",
       "report": "Supervision/2026-12-02_20261202T160015-0600_supervision.md"
+    },
+    {
+      "at": "2026-12-02T16:00:17.619983-06:00",
+      "verdict": "failing",
+      "report": "Supervision/2026-12-02_20261202T160018-0600_supervision.md"
     }
   ]
 }
