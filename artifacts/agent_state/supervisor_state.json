@@ -16,6 +16,11 @@
       "at": "2026-12-14T02:15:45.287452-06:00",
       "verdict": "degraded",
       "report": "Supervision/2026-12-14_20261214T021545-0600_supervision.md"
+    },
+    {
+      "at": "2026-12-14T23:38:31.331387-06:00",
+      "verdict": "failing",
+      "report": "Supervision/2026-12-14_20261214T233832-0600_supervision.md"
     }
   ]
 }
